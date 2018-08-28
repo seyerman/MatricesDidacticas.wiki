@@ -1,4 +1,1 @@
-Funcionalidad 1
-sdfsadfsd
-adsfadfasd
-asdfasdf
+texto de la columna izquierda
