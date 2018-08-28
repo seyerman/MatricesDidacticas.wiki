@@ -1,4 +1,4 @@
-Welcome to the MatricesDidacticas wiki!
+# Welcome to the MatricesDidacticas wiki!
 
-Funcionalidad 1
+[F 1](Funcionalidad 1)
 Funcionalidad 2
