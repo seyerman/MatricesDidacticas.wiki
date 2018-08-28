@@ -1,1 +1,1 @@
-texto de la columna izquierda
+texto de la columna derecha
